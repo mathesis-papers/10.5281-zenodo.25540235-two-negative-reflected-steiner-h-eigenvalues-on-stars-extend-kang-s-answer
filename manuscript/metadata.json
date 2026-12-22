@@ -1,0 +1,23 @@
+{
+  "id": "cooper-du-2025-reflected-steiner-h-eigenvalue-positivity",
+  "revision": 1,
+  "problem_ids": [
+    "cooper-du-2025-reflected-steiner-h-eigenvalue-positivity"
+  ],
+  "topic": "Real first-slot H-eigenvalues of last-slot-reflected Steiner forms of trees at even orders greater than two",
+  "title": "Two negative reflected Steiner H-eigenvalues on stars extend Kang's answer to Cooper and Du",
+  "creators": [
+    {
+      "name": "Haobo Ma",
+      "affiliation": "ChronoAI Pte Ltd, Singapore"
+    },
+    {
+      "name": "Wenlin Zhang",
+      "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore"
+    }
+  ],
+  "abstract": "Kang's quartic counterexample of 4 November 2026 (MathDB 2611.00028v1, Theorem 1) gives negative answers to Cooper and Du's positivity questions (arXiv:2505.10501v1, §4, p. 10). On every star with at least 25 vertices the last-slot-reflected Steiner form has at least two distinct negative real first-slot H-eigenvalues at each even order k ≥ 4. Normalizing the coordinate sum separates two roots of the row equations. At order four the threshold is sharp for vectors constant on the leaves.",
+  "summary": "Extending Kang's quartic example, we prove two distinct negative real first-slot H-eigenvalues for all n-vertex stars with n ≥ 25 at even orders k ≥ 4 and with n ≥ 3 at even orders k ≥ 20. The sharp quartic threshold for equal leaf coordinates and the diagonal and symmetrized consequences have written proofs. Lean declarations star_negative and result cover existence on the 48-vertex star at all even orders k ≥ 4 and the failure of universal positivity.",
+  "license": "cc-by-4.0",
+  "evidence_url": "https://github.com/the-omega-institute/trureturing/blob/b3df8def22ff60b76749b30af2a793150b18953a/D5/S3/Combinatorics/Graph/Steiner/CooperDuReflectedSteiner.lean"
+}
