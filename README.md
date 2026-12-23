@@ -5,13 +5,15 @@
 Kang's quartic counterexample of 4 November 2026 (MathDB 2611.00028v1, Theorem 1) gives negative answers to Cooper and Du's positivity questions (arXiv:2505.10501v1, §4, p. 10). On every star with at least 25 vertices the last-slot-reflected Steiner form has at least two distinct negative real first-slot H-eigenvalues at each even order k ≥ 4. Normalizing the coordinate sum separates two roots of the row equations. At order four the threshold is sharp for vectors constant on the leaves.
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.25540236](https://doi.org/10.5281/zenodo.25540236)
+- Concept DOI: [https://doi.org/10.5281/zenodo.25540235](https://doi.org/10.5281/zenodo.25540235)
 - License: CC-BY-4.0
 - Version: 1
 - Mathesis record: [cooper-du-2025-reflected-steiner-h-eigenvalue-positivity](https://mathesis-omega-research.apps.chrono-ai.fun/papers/cooper-du-2025-reflected-steiner-h-eigenvalue-positivity?version=1)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2026). Two negative reflected Steiner H-eigenvalues on stars extend Kang's answer to Cooper and Du. Mathesis, version 1. https://mathesis-omega-research.apps.chrono-ai.fun/papers/cooper-du-2025-reflected-steiner-h-eigenvalue-positivity?version=1
+Haobo Ma, Wenlin Zhang (2026). Two negative reflected Steiner H-eigenvalues on stars extend Kang's answer to Cooper and Du. Mathesis, version 1. https://doi.org/10.5281/zenodo.25540236
 
 ## Statement progress
 
